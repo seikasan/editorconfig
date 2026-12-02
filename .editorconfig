@@ -252,13 +252,21 @@ dotnet_naming_rule.non_private_fields.symbols = non_private_fields
 dotnet_naming_rule.non_private_fields.style = pascal_case
 dotnet_naming_rule.non_private_fields.severity = warning
 
-# All const fields and local constants: PascalCase.
-dotnet_naming_symbols.constants.applicable_kinds = field, local
+# Constant fields: PascalCase.
+dotnet_naming_symbols.constants.applicable_kinds = field
 dotnet_naming_symbols.constants.applicable_accessibilities = *
 dotnet_naming_symbols.constants.required_modifiers = const
 dotnet_naming_rule.constants.symbols = constants
 dotnet_naming_rule.constants.style = pascal_case
 dotnet_naming_rule.constants.severity = warning
+
+# Local constants: camelCase.
+dotnet_naming_symbols.local_constants.applicable_kinds = local
+dotnet_naming_symbols.local_constants.applicable_accessibilities = local
+dotnet_naming_symbols.local_constants.required_modifiers = const
+dotnet_naming_rule.local_constants.symbols = local_constants
+dotnet_naming_rule.local_constants.style = camel_case
+dotnet_naming_rule.local_constants.severity = warning
 
 # Explicit overlap resolution: private const takes PascalCase,
 # not the generic private field naming rule.
