@@ -323,3 +323,11 @@ generated_code = true
 
 [*.generated.cs]
 generated_code = true
+
+# Windows batch scripts
+[*.{bat,cmd}]
+end_of_line = crlf
+
+# Markdown
+[*.md]
+trim_trailing_whitespace = false
